@@ -18,6 +18,7 @@ Chú thích: Đơn hàng được đặt lúc 12:20, thuộc khung giờ cao đi
 - Tiêu đề mới: Chi tiết đơn hàng
 - Nút cũ: Proceed
 - Nút mới: Đặt hàng
+
 Bước 3: Phân loại UI và UX
 Thay đổi	Phân loại	Giải thích
 (a) Đổi màu nút Đặt đơn từ xám sang cam.	UI	Thay đổi màu sắc và hình thức hiển thị của giao diện.
